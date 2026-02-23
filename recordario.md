@@ -1,0 +1,1 @@
+//cambie del tsconfig.js "erasableSyntaxOnly": true => false, (de true a false);
